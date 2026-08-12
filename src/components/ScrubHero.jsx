@@ -69,7 +69,7 @@ export default function ScrubHero() {
     return () => { cancelAnimationFrame(raf); window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onResize) }
   }, [])
 
-  const playFilm = () => { const sec = secRef.current; if (!sec) return; filmScroll(sec.offsetTop + (sec.offsetHeight - window.innerHeight), 10) }
+  const playFilm = () => { const sec = secRef.current; if (!sec) return; filmScroll(sec.offsetTop + (sec.offsetHeight - window.innerHeight), 27) }
 
   return (
     <section className="scrub" ref={secRef} id="top" style={{ height: `${scrub.heightVh || 900}vh` }}>
